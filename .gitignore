@@ -1,0 +1,23 @@
+# Python bytecode y caché
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales y variables de entorno
+.env
+.env.*
+.venv/
+venv/
+env/
+
+# Archivos temporales y del sistema operativo
+*.tmp
+*.bak
+*.swp
+*.log
+.DS_Store
+Thumbs.db
+
+# Jupyter / Colab / Streamlit local
+.ipynb_checkpoints/
+.streamlit/secrets.toml
